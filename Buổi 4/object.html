@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let person = {
+            tên: 'Võ Quốc Vinh',
+            tuổi: 17,
+            trường: 'Mindx'
+        }
+        // truy xuất dữ liệu 
+        console.log(person.tên);
+        console.log(person['tuổi']);
+        // truy xuất toàn bộ phần tử
+        for (let key in person) {
+            console.log(key, ':', person[key]);
+        }
+        // thêm khóa
+        person.giớitính = 'Nam';
+        person['sởthích'] = 'Ăn uống';
+        console.log(person);
+        // tìm kiếm key có trong room hay không
+        if ('giớitính' in person) {
+            console.log('có');
+        } 
+        if (person.hasOwnProperty('giớitính')) {
+            console.log('có');
+        }
+        // xóa khóa
+        delete person.sởthích;
+        console.log(person);
+    </script>
+</body>
+
+</html>

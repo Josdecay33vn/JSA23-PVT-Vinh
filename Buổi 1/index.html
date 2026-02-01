@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Display</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-template-rows: auto;
+            
+
+            /* bài tập cho tạo 5 cột với cột 3 và cột 5 có kích thước 100px
+            cột 2 và cột 4 có kích thước 200px
+            cho hàng 1: 200px hàng 2: 300px */
+        }
+        .item{
+            background-color: antiquewhite;
+            border: 1px solid;
+            text-align: center;
+        }
+        .item2,
+        .item3 {
+            grid-column-start: 2;
+            grid-column-end: 4;
+        }
+        .item4 {
+            grid-row-start: 2;
+            grid-row-end: 4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item1">Item 1</div>
+        <div class="item item2">Item 2</div>
+        <div class="item item3">Item 3</div>
+        <div class="item item4">Item 4</div>
+        <div class="item item5">Item 5</div>
+        <div class="item item6">Item 6</div>
+        <div class="item item7">Item 7</div>
+        <div class="item item8">Item 8</div>
+    </div>
+</body>
+</html>

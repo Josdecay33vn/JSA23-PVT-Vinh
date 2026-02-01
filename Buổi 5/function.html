@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        ///---- hàm có giá trị trả về
+        // tạo 1 hàm tính tổng
+        function tinhTong(a, b) {
+            return a + b;
+        }
+        ///------hàm không có giá trị trả về
+        function sayHello(name) {
+            console.log('Xin chào bạn : ' + name);
+        }
+        // gọi hàm
+        let result = tinhTong(5, 10);
+        console.log(result);
+        sayHello('Vinh');
+        sayHello('MrBeast');
+
+        ///---- hàm tinh_tong(n) để tính tổng các số từ 1 đến n 
+        function tinh_tong(n) {
+            let sum = 0;
+            for (let i = 1; i <= n; i++) {
+                sum += i;
+            }
+            return sum;
+        }
+    </script>
+</body>
+</html>

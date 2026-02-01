@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // tạo 1 danh sách học sinh
+        let danhsachhocsinh = ['Tài', 'Lộc', 'Quá', 'Lớn']
+        // in phần tử thứ 3 ra danh sách 
+        console.log(danhsachhocsinh[3]);
+        //duyệt tất cả danh sách và in ra màn hình
+        for(let i = 0; i < danhsachhocsinh.length; i++){
+            console.log(danhsachhocsinh[i]);
+        }
+        // thêm phần tử vào cuối danh sách : dùng push
+        danhsachhocsinh.push('Đỏ', 'Đen');
+        console.log(danhsachhocsinh);
+        // thêm phần tử vào vị trí bất kì : dùng splice
+        danhsachhocsinh.splice(2, 1, 'Bình', 'Hưng', 'Hòa');
+        console.log(danhsachhocsinh);
+        // cập nhật phần tử 
+        let arr = [1,2,3,4,5];
+        arr[2] = 'Giá trị mới';
+        console.log(arr);
+        // cập nhật dùng splice
+        arr.splice(0, 2, 'Giá trị mới 1','Giá trị mới 2');
+        console.log(arr);
+        // tìm vị trí xuất hiện của phần tử
+        console.log('vị trí xuất hiện',arr.indexOf(4));
+        // xóa phần tử
+        // arr.splice(start, deleteCount)
+        arr.splice(3, 2);
+        console.log(arr);
+    </script>
+</body>
+</html>
